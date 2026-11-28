@@ -12,7 +12,7 @@ target_include_directories(smolchess PRIVATE
 )
 set_target_properties(smolchess PROPERTIES RUNTIME_OUTPUT_DIRECTORY ${CMAKE_SOURCE_DIR}/build/bin)
 if (WIN32)
-    set(CUTECHESS_CLI "${CMAKE_SOURCE_DIR}/build/assets/tools/cutechess-1.5.1-win64/cutechess-cli.exe")
+    set(CUTECHESS_CLI "${CMAKE_SOURCE_DIR}/build/assets/tools/cutechess-cli.exe")
 else ()
     set(CUTECHESS_CLI "${CMAKE_SOURCE_DIR}/build/assets/tools/cutechess-cli")
 endif ()
@@ -22,7 +22,7 @@ add_custom_target(playtest
     -engine cmd=$<TARGET_FILE:smolchess> name=p2
     -each proto=uci tc=inf
     -openings file=${CMAKE_SOURCE_DIR}/build/assets/books/8moves_v3.pgn format=pgn order=random
-    -games 10
+    -games 1
     -pgnout ${CMAKE_SOURCE_DIR}/build/assets/played_games.pgn
     DEPENDS smolchess
     WORKING_DIRECTORY ${CMAKE_SOURCE_DIR}
