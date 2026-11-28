@@ -7,7 +7,6 @@ A small chess bot.
 - Search: Negamax + alpha-beta
 
 ### config and usage
-- `assets/tools` contains the cutechess GUI which can be used to play against the engine
 - when compiling with CMAKE, the `playtest` target can be chosen to run playtesting using cutechess-cli
 
 ### dependency links

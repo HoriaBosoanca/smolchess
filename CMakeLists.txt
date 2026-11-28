@@ -14,7 +14,7 @@ set_target_properties(smolchess PROPERTIES RUNTIME_OUTPUT_DIRECTORY ${CMAKE_SOUR
 if (WIN32)
     set(CUTECHESS_CLI "${CMAKE_SOURCE_DIR}/build/assets/tools/cutechess-1.5.1-win64/cutechess-cli.exe")
 else ()
-    set(CUTECHESS_CLI "${CMAKE_SOURCE_DIR}/build/assets/tools/Cute_Chess-1.5.1-x86_64/usr/bin/cutechess-cli")
+    set(CUTECHESS_CLI "${CMAKE_SOURCE_DIR}/build/assets/tools/cutechess-cli")
 endif ()
 add_custom_target(playtest
     COMMAND "${CUTECHESS_CLI}"
